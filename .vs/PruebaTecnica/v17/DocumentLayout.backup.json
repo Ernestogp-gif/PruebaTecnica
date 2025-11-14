@@ -1,0 +1,187 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ernesto\\Desktop\\Doc_PruebaTecnica\\PruebaTecnica\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F750A11-63DF-4F50-9D12-3F6716FC494B}|PruebaTecnicaAPI\\PruebaTecnicaAPI.csproj|c:\\users\\ernesto\\desktop\\doc_pruebatecnica\\pruebatecnica\\pruebatecnicaapi\\controllers\\alumnocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F750A11-63DF-4F50-9D12-3F6716FC494B}|PruebaTecnicaAPI\\PruebaTecnicaAPI.csproj|solutionrelative:pruebatecnicaapi\\controllers\\alumnocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE048A03-6CB9-48C6-82EB-71C15B248D45}|Infrastructure\\Infrastructure.csproj|c:\\users\\ernesto\\desktop\\doc_pruebatecnica\\pruebatecnica\\infrastructure\\queries\\alumnoquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE048A03-6CB9-48C6-82EB-71C15B248D45}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\queries\\alumnoquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE048A03-6CB9-48C6-82EB-71C15B248D45}|Infrastructure\\Infrastructure.csproj|c:\\users\\ernesto\\desktop\\doc_pruebatecnica\\pruebatecnica\\infrastructure\\queries\\interfaces\\ialumnoquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE048A03-6CB9-48C6-82EB-71C15B248D45}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\queries\\interfaces\\ialumnoquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE048A03-6CB9-48C6-82EB-71C15B248D45}|Infrastructure\\Infrastructure.csproj|c:\\users\\ernesto\\desktop\\doc_pruebatecnica\\pruebatecnica\\infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE048A03-6CB9-48C6-82EB-71C15B248D45}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62421E1F-F77D-41B5-8EE8-3C3D7B98B9E5}|Core\\Core.csproj|c:\\users\\ernesto\\desktop\\doc_pruebatecnica\\pruebatecnica\\core\\entities\\docente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62421E1F-F77D-41B5-8EE8-3C3D7B98B9E5}|Core\\Core.csproj|solutionrelative:core\\entities\\docente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F750A11-63DF-4F50-9D12-3F6716FC494B}|PruebaTecnicaAPI\\PruebaTecnicaAPI.csproj|c:\\users\\ernesto\\desktop\\doc_pruebatecnica\\pruebatecnica\\pruebatecnicaapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F750A11-63DF-4F50-9D12-3F6716FC494B}|PruebaTecnicaAPI\\PruebaTecnicaAPI.csproj|solutionrelative:pruebatecnicaapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F750A11-63DF-4F50-9D12-3F6716FC494B}|PruebaTecnicaAPI\\PruebaTecnicaAPI.csproj|c:\\users\\ernesto\\desktop\\doc_pruebatecnica\\pruebatecnica\\pruebatecnicaapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6F750A11-63DF-4F50-9D12-3F6716FC494B}|PruebaTecnicaAPI\\PruebaTecnicaAPI.csproj|solutionrelative:pruebatecnicaapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62421E1F-F77D-41B5-8EE8-3C3D7B98B9E5}|Core\\Core.csproj|c:\\users\\ernesto\\desktop\\doc_pruebatecnica\\pruebatecnica\\core\\entities\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62421E1F-F77D-41B5-8EE8-3C3D7B98B9E5}|Core\\Core.csproj|solutionrelative:core\\entities\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62421E1F-F77D-41B5-8EE8-3C3D7B98B9E5}|Core\\Core.csproj|c:\\users\\ernesto\\desktop\\doc_pruebatecnica\\pruebatecnica\\core\\entities\\aula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62421E1F-F77D-41B5-8EE8-3C3D7B98B9E5}|Core\\Core.csproj|solutionrelative:core\\entities\\aula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a83394e3-39c2-4678-a3c8-364b69d78fd3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\Ernesto\\Desktop\\Doc_PruebaTecnica\\PruebaTecnica\\Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\Ernesto\\Desktop\\Doc_PruebaTecnica\\PruebaTecnica\\Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T17:28:52.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AlumnoQuery.cs",
+              "DocumentMoniker": "C:\\Users\\Ernesto\\Desktop\\Doc_PruebaTecnica\\PruebaTecnica\\Infrastructure\\Queries\\AlumnoQuery.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Queries\\AlumnoQuery.cs",
+              "ToolTip": "C:\\Users\\Ernesto\\Desktop\\Doc_PruebaTecnica\\PruebaTecnica\\Infrastructure\\Queries\\AlumnoQuery.cs",
+              "RelativeToolTip": "Infrastructure\\Queries\\AlumnoQuery.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowCAAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T17:18:37.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AlumnoController.cs",
+              "DocumentMoniker": "C:\\Users\\Ernesto\\Desktop\\Doc_PruebaTecnica\\PruebaTecnica\\PruebaTecnicaAPI\\Controllers\\AlumnoController.cs",
+              "RelativeDocumentMoniker": "PruebaTecnicaAPI\\Controllers\\AlumnoController.cs",
+              "ToolTip": "C:\\Users\\Ernesto\\Desktop\\Doc_PruebaTecnica\\PruebaTecnica\\PruebaTecnicaAPI\\Controllers\\AlumnoController.cs",
+              "RelativeToolTip": "PruebaTecnicaAPI\\Controllers\\AlumnoController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T17:18:24.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ernesto\\Desktop\\Doc_PruebaTecnica\\PruebaTecnica\\PruebaTecnicaAPI\\Program.cs",
+              "RelativeDocumentMoniker": "PruebaTecnicaAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\Ernesto\\Desktop\\Doc_PruebaTecnica\\PruebaTecnica\\PruebaTecnicaAPI\\Program.cs",
+              "RelativeToolTip": "PruebaTecnicaAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T16:39:48.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Docente.cs",
+              "DocumentMoniker": "C:\\Users\\Ernesto\\Desktop\\Doc_PruebaTecnica\\PruebaTecnica\\Core\\Entities\\Docente.cs",
+              "RelativeDocumentMoniker": "Core\\Entities\\Docente.cs",
+              "ToolTip": "C:\\Users\\Ernesto\\Desktop\\Doc_PruebaTecnica\\PruebaTecnica\\Core\\Entities\\Docente.cs",
+              "RelativeToolTip": "Core\\Entities\\Docente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T17:20:03.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IAlumnoQuery.cs",
+              "DocumentMoniker": "C:\\Users\\Ernesto\\Desktop\\Doc_PruebaTecnica\\PruebaTecnica\\Infrastructure\\Queries\\interfaces\\IAlumnoQuery.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Queries\\interfaces\\IAlumnoQuery.cs",
+              "ToolTip": "C:\\Users\\Ernesto\\Desktop\\Doc_PruebaTecnica\\PruebaTecnica\\Infrastructure\\Queries\\interfaces\\IAlumnoQuery.cs",
+              "RelativeToolTip": "Infrastructure\\Queries\\interfaces\\IAlumnoQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T17:25:32.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Ernesto\\Desktop\\Doc_PruebaTecnica\\PruebaTecnica\\PruebaTecnicaAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "PruebaTecnicaAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\Ernesto\\Desktop\\Doc_PruebaTecnica\\PruebaTecnica\\PruebaTecnicaAPI\\appsettings.json",
+              "RelativeToolTip": "PruebaTecnicaAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-14T17:21:26.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Aula.cs",
+              "DocumentMoniker": "C:\\Users\\Ernesto\\Desktop\\Doc_PruebaTecnica\\PruebaTecnica\\Core\\Entities\\Aula.cs",
+              "RelativeDocumentMoniker": "Core\\Entities\\Aula.cs",
+              "ToolTip": "C:\\Users\\Ernesto\\Desktop\\Doc_PruebaTecnica\\PruebaTecnica\\Core\\Entities\\Aula.cs",
+              "RelativeToolTip": "Core\\Entities\\Aula.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T17:19:09.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Alumno.cs",
+              "DocumentMoniker": "C:\\Users\\Ernesto\\Desktop\\Doc_PruebaTecnica\\PruebaTecnica\\Core\\Entities\\Alumno.cs",
+              "RelativeDocumentMoniker": "Core\\Entities\\Alumno.cs",
+              "ToolTip": "C:\\Users\\Ernesto\\Desktop\\Doc_PruebaTecnica\\PruebaTecnica\\Core\\Entities\\Alumno.cs",
+              "RelativeToolTip": "Core\\Entities\\Alumno.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T16:41:36.175Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

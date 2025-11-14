@@ -1,0 +1,97 @@
+[
+  {
+    "ContainingType": "PruebaTecnicaAPI.Controllers.AlumnoController",
+    "Method": "AsignarAlumnoAula",
+    "RelativePath": "api/Alumno/asignar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idAlumno",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "idAula",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PruebaTecnicaAPI.Controllers.AlumnoController",
+    "Method": "Eliminar",
+    "RelativePath": "api/Alumno/Eliminar/{idAlumno}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idAlumno",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PruebaTecnicaAPI.Controllers.AlumnoController",
+    "Method": "ListarPorAula",
+    "RelativePath": "api/Alumno/ListarPorAula",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idAula",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PruebaTecnicaAPI.Controllers.AlumnoController",
+    "Method": "ListarPorDocente",
+    "RelativePath": "api/Alumno/ListarPorDocente",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "docente",
+        "Type": "Core.Entities.Docente",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PruebaTecnicaAPI.Controllers.AlumnoController",
+    "Method": "Saludo",
+    "RelativePath": "api/Alumno/saludar",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PruebaTecnicaAPI.Controllers.AlumnoController",
+    "Method": "UpdateAlumno",
+    "RelativePath": "api/Alumno/update",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "alumno",
+        "Type": "Core.Entities.Alumno",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
